@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <title>Document</title>
+  </head>
+  <body class="container w-50 bg-black">
+    <h2 class="text-white mt-2">OWNER</h2>
+    <form id="owner-form" class="row g-3" data-np-intersection-state="visible" data-np-checked="1" data-np-watching="1">
+      <div class="col-12">
+        <label for="inputZip" class="form-label text-info">Name</label>
+        <input type="text" class="form-control" id="inputOwnerName" data-np-intersection-state="visible" />
+      </div>
+      <div class="col-12">
+        <label for="inputZip" class="form-label text-info">Surname</label>
+        <input type="text" class="form-control" id="inputOwnerLastName" data-np-intersection-state="visible" />
+      </div>
+      <div class="col-12">
+        <label for="inputZip" class="form-label text-info">Age</label>
+        <input type="text" class="form-control" id="inputOwnerAge" data-np-intersection-state="visible" />
+      </div>
+      <div class="col-12">
+        <label for="inputZip" class="form-label text-info">Location</label>
+        <input type="text" class="form-control" id="inputOwnerLocation" data-np-intersection-state="visible" />
+      </div>
+      <div class="d-flex justify-content-between align-items-baseline">
+        <button type="submit" class="btn btn-primary">ADD OWNER</button>
+        <p id="ageResult" class="text-info"></p>
+      </div>
+    </form>
+    <h2 class="text-white mt-5">PET</h2>
+    <form id="pet-form" class="row g-3" data-np-intersection-state="visible" data-np-checked="1" data-np-watching="1">
+      <div class="col-12">
+        <label for="inputState" class="form-label text-info">Select the owner</label>
+        <select id="ownerChooser" class="form-select" data-np-autofill-field-type="state"></select>
+      </div>
+      <div class="col-12">
+        <label for="inputZip" class="form-label text-info">Name</label>
+        <input type="text" class="form-control" id="inputPetName" data-np-intersection-state="visible" />
+      </div>
+      <div class="col-12">
+        <label for="inputZip" class="form-label text-info">Species</label>
+        <input type="text" class="form-control" id="inputPetSpecies" data-np-intersection-state="visible" />
+      </div>
+      <div class="col-12">
+        <label for="inputZip" class="form-label text-info">Breed</label>
+        <input type="text" class="form-control" id="inputPetBreed" data-np-intersection-state="visible" />
+      </div>
+      <div class="d-flex justify-content-between align-items-baseline">
+        <button type="submit" class="btn btn-primary">ADD PET</button>
+        <p id="compareOwnerResult" class="text-info"></p>
+      </div>
+    </form>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
